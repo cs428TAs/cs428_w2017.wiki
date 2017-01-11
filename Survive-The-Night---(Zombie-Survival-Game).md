@@ -3,21 +3,29 @@ This page is still a work in progress ...
 # Overview
 Games are fun. Zombies are fun. The match made between the two is one made in heaven (which is ironic considering ... well ... zombies). A quick search into "zombie survival games" will show that there are plenty of game makers that have already jumped onto the zombie game band wagon. The goal of this project is to put together a new type of zombie game experience that is unique in it's blending of combat/crafting/survival mechanics and multiplayer interaction. Read with caution, many elements of this project are still flexible. What is proposed here is just one vision of what it could be.
 
-## Game Vision
-
 # Game Details
+Below is a rough sketch of game elements and ideas that would be (or not be) incorporated into the final project.
+
 ## Game Mechanics
 The approach to this game would be to combine the best game mechanics of the gaming world of today and combine them into a simple looking fun experience. Mechanics could include...
 
 ### Skills and Attributes
-1. Skills and Attributes - similar to RPG games of old (D&D, Pre-Skyrim Elderscrolls, Fallout)
+Skills and Attribute mechanics are pretty common to Role Playing Games. There wouldn't be anything special about their role in this game beyond their ability to impact the player's ability to do certain things or craft certain items.
 
 ### Crafting
-2. Crafting - Many influences (Minecraft, Fallout, Terreria, etc.)
-3. World Generation - Think Minecraft but with cities, houses, and such
-4. Base Building
-5. Combat - Many ways this could be implemented
-6. Massive Multiplayer
+The creation of items and buildings is key to many survival games. Being able to create progressively advanced items gives the player a sense of purpose and progress. See Minecraft, Terreria, World of Warcraft, etc.
+
+### World Generation
+This would be a feature that would be fun to play with. Random world generation can be complex and would probably be a later stage feature.
+
+### Base Building
+Any game where you can build anything turns into a game where you build a base to be king over. In a zombie game this base becomes a platform for some sort of tower defense game.
+
+### Combat
+This feature would pull influence from some members of the Final Fantasy franchise. Player action would be wrangled by some sort of action point or stamina system. Walking and picking stuff up would be in real time, but the player's ability to shoot or run would be regulated by a slowly recharging status bar. The hope would be that the game would feel like a pseudo turn based system where players have to choose prioritize their actions in a strategic manner.
+
+### Multiplayer
+The game would hopefully be enjoyable in a single player form that only gets better with more players. Whether that means joining together and forming small villages that slowly build into safe zone cities, or games of roaming players hunting and killing each other for resources. There are zombie games out there that have multiplayer involved, but they are too graphically/computationally complex to handle more than 8 or 10 people. Thousand player servers would be fun to see.
 
 ## Technical Considerations
 * Rather than attempting to integrate high fidelity 3D graphics, Survive The Night would use a more simple 2D pixel-esk approach to graphics. The simpler graphics would mean that greater focus could be paid to game-play mechanics.
@@ -28,7 +36,7 @@ This project would provide many fun opportunities to test/develop some computer 
 
 1. Random World Generation techniques
 2. Server-Client architecture with many concurrent clients
-3. Artificial Intelligence via enemy NPCs
+3. Artificial Intelligence 
 4. Game balancing and design
 4. Multi-platform Development
 
