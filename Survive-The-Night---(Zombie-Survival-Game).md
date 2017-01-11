@@ -38,4 +38,9 @@ The player wakes in a regular looking room in a house. A short tutorial walks th
 
 The player would then continue to spend the daylight hours scavenging for materials and then hastily running for cover when the sun goes down. The small home the game started with slowly becomes a mighty fortress of safety as the player fights and crafts their way past stronger and stronger enemies in an attempt to survive as long as possible.
 
+## Interested Individuals
+
+1. Clayton Condie
+2. ...
+
 
