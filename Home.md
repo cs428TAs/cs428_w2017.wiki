@@ -14,15 +14,17 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 4. Add a new line at the bottom of the numbered list with your idea.<sup>2</sup>
 5. Link the entry mentioned in step 4 to the page created in steps 1-2.<sup>3</sup>
 
-<sup>1</sup> You may wish to copy my example. You will need a list of interested individuals at the bottom of the page.
-
-<sup>2</sup> Please keep the example line at the bottom of the list, update its number.
-
-<sup>3</sup> Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`. Or, enclose the text in single brackets and the address in parentheses, such as: `[A Random Github Page](https://github.com/jmh010)`.
-
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
 ### Links to Proposed Projects
 
 1. (1) [[Joseph's Proposal Example]]
 2. (# of interested individuals) Name of project linked to description
+
+### Notes
+
+<sup>1</sup> You may wish to copy my example. You will need a list of interested individuals at the bottom of the page.
+
+<sup>2</sup> Please keep the example line at the bottom of the list, update its number.
+
+<sup>3</sup> Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`. Or, enclose the text in single brackets and the address in parentheses, such as: `[A Random Github Page](https://github.com/jmh010)`.
