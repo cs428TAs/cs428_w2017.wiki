@@ -20,7 +20,8 @@ After the deadline for proposals are in, students will put their names on lists 
 
 1. (1) [[Joseph's Proposal Example]]
 2. (1) [[Survive The Night   (Zombie Survival Game)]]
-3. (# of interested individuals) Name of project linked to description
+3. (1) [[Media Companion App]]
+4. (# of interested individuals) Name of project linked to description
 
 ### Notes
 
