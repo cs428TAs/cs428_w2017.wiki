@@ -1,4 +1,3 @@
-This is not done yet ... but I need to change computers
 
 # Overview
 Games are fun. Zombies are fun. The match made between the two is one made in heaven (which is ironic considering ... well ... zombies). A quick search into "zombie survival games" will show that there are plenty of game makers that have already jumped onto the zombie game band wagon. The goal of this project is to put together a new type of zombie game experience that is unique in it's blending of combat/crafting/survival mechanics and multiplayer interaction. Read with caution, many elements of this project are still flexible. What is proposed here is just one vision of what it could be.
