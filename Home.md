@@ -11,8 +11,11 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1. Create a new page from the wiki menu.
 2. Post information regarding your project.
 3. Edit this page.
-4. Add a new line at the bottom of the numbered list with your idea. (Please keep the example line at the bottom of the list, update the number.)
-5. Link the entry mentioned in step 4 to the page created in steps 1-2. (Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`.)
+4. Add a new line at the bottom of the numbered list with your idea.<sup>1</sup>
+5. Link the entry mentioned in step 4 to the page created in steps 1-2.<sup>2</sup>
+
+<sup>1</sup>: Please keep the example line at the bottom of the list, update its number.
+<sup>2</sup>: Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`.
 
 ### Links to Proposed Projects
 
