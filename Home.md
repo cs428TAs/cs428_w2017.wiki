@@ -16,7 +16,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 <sup>1</sup> Please keep the example line at the bottom of the list, update its number.
 
-<sup>2</sup> Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`.
+<sup>2</sup> Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`. Or, enclose the text in single brackets and the address in parentheses, such as: `[A Random Github Page](https://github.com/jmh010)`.
 
 ### Links to Proposed Projects
 
