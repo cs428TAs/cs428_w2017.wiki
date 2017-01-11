@@ -18,7 +18,7 @@ I think another great feature would be to keep track of what users watch, and wh
 
 * This format works best as a mobile app (most likely on Android, because of accessibility). We would need the app to be created and styled for this format.
 
-* Database: We need to store shows, movies, books, comments, and user info.
+* Database: We need to store lists of shows, movies and books, comments, and user info.
 
 * Search: We want to let users search for anything in that database
 
