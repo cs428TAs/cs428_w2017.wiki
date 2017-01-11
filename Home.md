@@ -20,4 +20,5 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ### Links to Proposed Projects
 
-1. (# of interested individuals) Name of project linked to description
+1. [[Joseph's Proposal Example]]
+2. (# of interested individuals) Name of project linked to description
