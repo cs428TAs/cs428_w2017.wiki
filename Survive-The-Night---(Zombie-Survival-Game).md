@@ -1,26 +1,24 @@
 This is not done yet ... but I need to change computers
 
 # Overview
-Games are fun. Zombies are fun. The match made between the two is one made in heaven (which is ironic considering ... well ... zombies). A quick search into "zombie survival games" will show that there are plenty of game makers that have already jumped onto the zombie game band wagon. The goal of this kickstarter is to put together a new type of zombie game experience that is unique in it's blending of combat/crafting/survival mechanics and multiplayer interaction. Read with caution, many elements of this project are still flexible. What is proposed here is just one vision of what it could be.
+Games are fun. Zombies are fun. The match made between the two is one made in heaven (which is ironic considering ... well ... zombies). A quick search into "zombie survival games" will show that there are plenty of game makers that have already jumped onto the zombie game band wagon. The goal of this project is to put together a new type of zombie game experience that is unique in it's blending of combat/crafting/survival mechanics and multiplayer interaction. Read with caution, many elements of this project are still flexible. What is proposed here is just one vision of what it could be.
 
-## Approach
-The approach to this game would be to combine the best game mechanics of the gaming world of today and combine them into a simple looking fun experience. Influences include...
+## Game Mechanics
+The approach to this game would be to combine the best game mechanics of the gaming world of today and combine them into a simple looking fun experience. Mechanics could include...
 
-1. Skills and Attributes - Divinity: Original Sin and/or the pre-Skyrim Elder Scrolls Series
-2. Crafting - Minecraft and/or the Fallout NV/4 crafting
-3. World Generation - The randomness of Minecraft combined with the leveled zones of World of Warcraft
-
-
+1. Skills and Attributes - similar to RPG games of old (D&D, Pre-Skyrim Elderscrolls, Fallout)
+2. Crafting - Many influences (Minecraft, Fallout, Terreria, etc.)
+3. World Generation - Think Minecraft but with cities, houses, and such
+4. Base Building
+5. Combat - Many ways this could be implemented
+6. Massive Multiplayer
 
 # Detailed Information
 ## Player Experience
 The vision for Survive the Night is for a game that could be played alone, in small groups, or hosted for any number of people to join.
 
-## Game Mechanics
-
-
 ## Game Engine Approach
-Rather than attempting to integrate high fidelity 3D graphics, Survive The Night would use a more simple 2D pixel-esk approach to graphics. 
+Rather than attempting to integrate high fidelity 3D graphics, Survive The Night would use a more simple 2D pixel-esk approach to graphics. The simpler graphics would mean that greater focus could be paid to game-play mechanics.
 
 ## Technical Opportunities
 This project would provide many fun opportunities to test/develop some computer science techniques that may not have been offered in other computer science courses. These may include ...
