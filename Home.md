@@ -14,4 +14,6 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 4. Add a new line at the bottom of the numbered list with your idea. (Please keep the example line at the bottom of the list, update the number.)
 5. Link the entry mentioned in step 4 to the page created in steps 1-2. Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`.
 
+### Links to Proposed Projects
+
 1. (# of interested individuals) Name of project linked to description
