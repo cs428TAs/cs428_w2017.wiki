@@ -24,6 +24,6 @@ I think another great feature would be to keep track of what users watch, and wh
 
 * Social Connectivity: We need our users to be able to connect to each other, and possibly to be notified when users they follow add new commentaries
 
-# Interested Students
+# Interested Individuals
 1. Trevor Anderson
 2. 
