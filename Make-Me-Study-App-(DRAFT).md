@@ -4,6 +4,7 @@ Technology can be very, very distracting. Few students can boast of never gettin
 
 ## Make Me Study: A multi platform solution
 
+
 ### Cell Phone Lock Screen
 Android: Android phones and tablets allow for widgets to be developed for the lock screen. Ideally, the widget could take enough space on the screen to push the lock mechanism off, forcing the user to answer the question before opening the phone. If that's not an option, it could be done in parallel with the normal lock mechanism. 
 
