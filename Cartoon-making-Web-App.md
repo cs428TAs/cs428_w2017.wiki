@@ -21,7 +21,7 @@ My hope is that this web application can eventually become a commercial product.
 
 As a web application, it will naturally have the unique feature that users can access and edit their cartoons from anywhere. We could also add Google Docs-style collaboration, where multiple people in different places can work on the same cartoon project at the same time. This could be a big selling point since, as far as I know, there is no cartoon-making software that offers it.
 
-There are many teen and pre-teen hobbyist animators that have not been doing it long enough to become stuck on any one software for making their cartoons. That's the group that it can be marketed to. In addition to this, it will take fewer steps to access and try out than a desktop application, which needs to be downloaded and installed. This aspect of the user experience will help to bring in more new users. My hope is that, if we can make a solid product, we can overcome obstacles associated with entering the market and we'll be able build a good user base.
+There are many teen and pre-teen hobbyist animators that have not been doing it long enough to become stuck on any one software for making their cartoons. That's the group that it can be marketed to. In addition to this, it will take fewer steps to access and try out than a desktop application, which needs to be downloaded and installed. This aspect of the user experience will help to bring in more new users. My hope is that, if we can make a solid product, we can overcome obstacles associated with entering the market and we'll be able build a solid user base.
 
 ## Interested Individuals
 
