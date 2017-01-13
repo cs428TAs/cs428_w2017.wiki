@@ -22,7 +22,8 @@ After the deadline for proposals are in, students will put their names on lists 
 2. (1) [[Survive The Night   (Zombie Survival Game)]]
 3. (1) [[Media Companion App]]
 4. (7) [[Challenge Chess]]
-5. (# of interested individuals) Name of project linked to description
+5. (1) [[Patriarchal]]
+6. (# of interested individuals) Name of project linked to description
 
 ### Notes
 
