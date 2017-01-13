@@ -1,4 +1,4 @@
-This page is to help everyone brainstorm ideas. I have a couple technologies I would like to become familiar with but don't quite know what to make with them.
+This page is to help everyone brainstorm ideas. The idea is to compile a list of technologies that you are interested in learning. That way, everyone can be thinking of exciting ways to implement those technologies.
 
 ## Get Started
 1. Read through the list
