@@ -32,3 +32,5 @@ After the deadline for proposals are in, students will put their names on lists 
 <sup>2</sup> Please keep the example line at the bottom of the list, update its number.
 
 <sup>3</sup> Add two brackets if the page name is the same as the entry, such as: `[[Name of Page]]`. Or, enclose the text in single brackets and the address in parentheses, such as: `[A Random Github Page](https://github.com/jmh010)`.
+
+If you're having trouble coming up with ideas check out the [[Brainstorm]] page.
