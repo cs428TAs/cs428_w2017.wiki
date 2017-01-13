@@ -18,14 +18,16 @@ After the deadline for proposals are in, students will put their names on lists 
 
 ### Links to Proposed Projects
 
-1. (1) [[Joseph's Proposal Example]]
-2. (1) [[Survive The Night   (Zombie Survival Game)]]
-3. (1) [[Media Companion App]]
-4. (7) [[Challenge Chess]]
-5. (1) [[Patriarchal]]
-6. (1) [[Recreate classic computer games]]
-7. (1) [[Cartoon making Web App]]
-8. (# of interested individuals) Name of project linked to description
+
+*#* | Project                                           | # of interested individuals 
+----|---------------------------------------------------|----------------------------
+1   | [[Joseph's Proposal Example]]                     | 1
+2   | [[Survive The Night   (Zombie Survival Game)]]    | 1 
+3   | [[Media Companion App]]                           | 1
+4   | [[Challenge Chess]]                               | 7
+5   | [[Patriarchal]]                                   | 1
+6   | [[Recreate classic computer games]]               | 1
+7   | [[Cartoon making Web App]]                        | 1
 
 ### Notes
 
