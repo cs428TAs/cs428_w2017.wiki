@@ -8,3 +8,4 @@ I'm proposing the project of taking an old, classic game, and rewriting it from 
 
 ## Interested Individuals
 1. Dan Steren
+2. Michael Farnsworth 
