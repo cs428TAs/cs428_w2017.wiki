@@ -28,6 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Patriarchal]]                                   | 1
 6   | [[Recreate classic computer games]]               | 1
 7   | [[Cartoon Making Web App]]                        | 1
+8   | [[Munchkins webapp]]                              | 1
 
 ### Notes
 
