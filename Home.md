@@ -24,7 +24,8 @@ After the deadline for proposals are in, students will put their names on lists 
 4. (7) [[Challenge Chess]]
 5. (1) [[Patriarchal]]
 6. (1) [[Recreate classic computer games]]
-7. (# of interested individuals) Name of project linked to description
+7. (1) [[Cartoon making Web App]]
+8. (# of interested individuals) Name of project linked to description
 
 ### Notes
 
