@@ -27,7 +27,7 @@ After the deadline for proposals are in, students will put their names on lists 
 4   | [[Challenge Chess]]                               | 7
 5   | [[Patriarchal]]                                   | 1
 6   | [[Recreate classic computer games]]               | 1
-7   | [[Cartoon making Web App]]                        | 1
+7   | [[Cartoon Making Web App]]                        | 1
 
 ### Notes
 
