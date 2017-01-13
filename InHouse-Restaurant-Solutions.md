@@ -6,9 +6,12 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 # POSSIBLE FEATURES
 * View Menu Options
 * Order food
+* Pay the bill
 * Easily split the bill if desired
 * Check restaurant approximate wait time/available tables
 * Reserve a Table
+* Leave Comment or review
+* Restaurant Reward's program 
 
 # INTERESTED INDIVIDUALS
 1. Scott McKenzie
