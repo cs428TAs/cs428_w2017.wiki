@@ -45,6 +45,7 @@ The player would then continue to spend the daylight hours scavenging for materi
 ## Interested Individuals
 
 1. Clayton Condie
-2. ...
+2. Andrew Manwaring
+3. ...
 
 
