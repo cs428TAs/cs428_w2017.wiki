@@ -7,6 +7,7 @@ This project also has the benefit that it can be built as a very small core with
 # Work involved:
 
 To create the most basic version of a cartoon-making application, all we will have to do is:
+
 1. Build the UI infrastructure and view refresher (Easier than it sounds)
 2. Build models for layers and drawing objects
 3. Create a pen tool
