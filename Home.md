@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Cartoon Making Web App]]                        | 1
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 1
-
+10  | [[Risk]]                                          | 1
 ### Notes
 
 <sup>1</sup> You may wish to copy my example. You will need a list of interested individuals at the bottom of the page.
