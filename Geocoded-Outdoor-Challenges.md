@@ -1,6 +1,6 @@
 I propose we create a mobile app (iOS & Android) for outdoor challenges.  The idea would be to have groups of friends who participate in activities such as hiking, biking, skiing etc.  They would form their friend group and challenge each other to reach specific geo locations.  Any one of your friends could go somewhere, say the top of a mountain, and plant a flag or achievement linked with a message/video/hidden link/etc.  Their friends would then see the challenge and in order to open or get access to the content would have to reach that point with their phone to prove they have achieved it.
 
-Note: This would have to have some offline functionality (or queued content) to allow for out of service areas.  But geolocation will always work if you have a signal or not (dependent on satellites not cell coverage).
+Note: This would have to have some offline functionality (or queued content) to allow for out of service areas; however, geolocation will always work if you have a signal or not (dependent on satellites not cell coverage).
 
 ## Interested Individuals
 
