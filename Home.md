@@ -29,6 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Recreate classic computer games]]               | 1
 7   | [[Cartoon Making Web App]]                        | 1
 8   | [[Munchkins(or something like it) webapp]]        | 1
+9   | [[InHouse Restaurant Solutions]]                  | 1
 
 ### Notes
 
