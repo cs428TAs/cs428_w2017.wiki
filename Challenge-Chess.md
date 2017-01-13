@@ -17,4 +17,5 @@ For this app we will need to develop a server with a database system to register
 5. Zach Nelson
 6. Seth Lam
 7. Brennen Barney
-8. ...
+8. Andrew King
+9...
