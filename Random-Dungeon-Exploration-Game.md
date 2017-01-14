@@ -10,3 +10,7 @@ Requirements for this project would include:
 2. Random dungeon generation algorithms
 3. Graphical interface (8-bit style graphics might be cool? Up for discussion)
 
+# Interested Individuals
+
+1. Zachary Lohner
+
