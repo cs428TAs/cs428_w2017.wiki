@@ -26,4 +26,5 @@ There are many teen and pre-teen hobbyist animators that have not been doing it 
 ## Interested Individuals
 
 1. John Larson
-2. 
+2. Laura Hovey
+3. 
