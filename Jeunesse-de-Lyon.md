@@ -6,7 +6,7 @@ The Lyon, France, stake organizes every year a girl/boy camp and a youth confere
 * save it for later completion
 * keep track of the inscription process
 * remember participants form previous years
-* know what document/information is missing
+* know what document/information is missing  
 The website would
 * make all the information gathered accessible to the leaders
 * provides informations about the activity (material needed, map of the location...)
