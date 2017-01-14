@@ -11,3 +11,6 @@ I did see a similar game here: https://www.rockpapershotgun.com/2013/08/15/a-web
 I played a game as a kid called Tropico https://en.wikipedia.org/wiki/Tropico that had a lot of these government simulation ideas in it and was a lot of fun at the time.
 
 If anyone's interested in this, go ahead and put your name down below and we'll see if there's enough of us to make a team. Also, feel free to include any edits to this page if you think there's something that would make this idea more interesting.
+
+# Interested Individuals
+1. J.R. Walther
