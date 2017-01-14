@@ -16,6 +16,6 @@ The website would
 
 The website and database containing these info will have to be very secure as medical and insurance information about minor will be stored. A username and password would be necessary to access the website.
 
-# Interested people
+# Interested individuals
 
 1. Melanie Lambson
