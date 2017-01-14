@@ -22,11 +22,11 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                     | 1
-2   | [[Survive The Night   (Zombie Survival Game)]]    | 2 
+2   | [[Survive The Night   (Zombie Survival Game)]]    | 4 
 3   | [[Media Companion App]]                           | 1
 4   | [[Challenge Chess]]                               | 8
 5   | [[Patriarchal]]                                   | 1
-6   | [[Recreate classic computer games]]               | 1
+6   | [[Recreate classic computer games]]               | 4
 7   | [[Cartoon Making Web App]]                        | 1
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 4
