@@ -29,6 +29,7 @@ The game would hopefully be enjoyable in a single player form that only gets bet
 
 ## Technical Considerations
 * Rather than attempting to integrate high fidelity 3D graphics, Survive The Night would use a more simple 2D pixel-esk approach to graphics. The simpler graphics would mean that greater focus could be paid to game-play mechanics.
+*In contrast to other 3D zombie games, which turn into first person shooter style games, the 2D approach would hopefully turn the  game into a strategy-esk game.
 * Server-side functionality will be generic enough to enable any platform to connect with the server. It would be cool to see a 100+ person server with players playing on PC's, Consoles, Mobile, and such
 * World generation algorithms are cool, and this would be a fun platform to experiment with.
 
