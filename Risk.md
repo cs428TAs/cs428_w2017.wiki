@@ -4,4 +4,5 @@ I propose that we remake the risk game
 
 1. Seth Lam
 2. Hunter Rees
-3. ...
+3. Andrew Manwaring
+4. ...
