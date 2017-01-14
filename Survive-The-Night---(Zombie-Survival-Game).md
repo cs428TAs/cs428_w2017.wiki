@@ -47,6 +47,6 @@ The player would then continue to spend the daylight hours scavenging for materi
 1. Clayton Condie
 2. Andrew Manwaring (If I may, one thing I would love to add to the gameplay would be a large variety of funny weapons and traps for killing zombies. See: https://www.youtube.com/watch?v=KuuJr6i9mcA)
 3. Mike Farnsworth 
-4. ...
+4. J.R. Walther
 
 
