@@ -35,6 +35,8 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 1
+15  | [[RNG Dungeon Exploration RPG]]                   | 2
+
 ### Notes
 
 <sup>1</sup> You may wish to copy my example. You will need a list of interested individuals at the bottom of the page.
