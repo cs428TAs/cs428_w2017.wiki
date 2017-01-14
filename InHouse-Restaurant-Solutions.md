@@ -4,7 +4,7 @@ For restaurant goers who want better access to, or the ability to circumvent, a 
 Have you ever been at a restaurant, finished eating, and had to wait 15 more minutes just for the waiter to bring you your bill?  The idea would be to create an app that would eliminate the small inconveniences that can accompany a busy or grumpy waiter/waitress.  If you've ever eaten at Chili's you've probably seen and used the Ziosk they have at each table.  It would be similar to this, but rather than a giant iPad/kiosk sitting on your table taking space, people would be able to have this functionality from the comfort of their phone.  This would also prove as an incentive for smaller businesses that may not be able to afford Ziosk pricing.
 
 # POSSIBLE FEATURES
-* View Menu Options
+* View Menu Optionst
 * Order food
 * Pay the bill
 * Easily split the bill if desired
@@ -18,3 +18,4 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 2. Brennen Barney
 3. Hojune Yoo
 4. David Call
+5. Danny Harding
