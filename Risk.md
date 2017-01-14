@@ -3,4 +3,5 @@ I propose that we remake the risk game
 ## Interested Individuals
 
 1. Seth Lam
-2. ...
+2. Hunter Rees
+3. ...
