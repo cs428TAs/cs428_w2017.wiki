@@ -3,4 +3,5 @@ Sometimes cooking is a pain. The idea is an automatic meal planner that plans ou
 There are plenty of extra features that could be added in after the basic functionality such as allowing users to see comments about the recipes from others, suggestions on how to prepare the food, variations on the meal, allowing users to add and share recipes of their own, etc. This app could grow a lot... maybe even get integration with Amazon Fresh to actually do the shopping for you??
 
 Interested:
+
 1. Matt Manhardt
