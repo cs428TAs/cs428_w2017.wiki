@@ -29,7 +29,7 @@ After the deadline for proposals are in, students will put their names on lists 
 6   | [[Recreate classic computer games]]               | 5
 7   | [[Cartoon Making Web App]]                        | 1
 8   | [[Munchkins(or something like it) webapp]]        | 1
-9   | [[InHouse Restaurant Solutions]]                  | 4
+9   | [[InHouse Restaurant Solutions]]                  | 5
 10  | [[Risk]]                                          | 3
 11  | [[Geocoded Outdoor Challenges]]                   | 2
 12  | [[Fruits and Veggies for the Inner City]]         | 1
@@ -38,6 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 2
 16  | [[Meal Planner]]                                  | 1
 17  | [[Make Me Study App]]                             | 1
+18  | [[Small Business Management App]]                 | 1
 
 ### Notes
 
