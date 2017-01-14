@@ -32,3 +32,4 @@ I think this app will be a great project because (I believe) we can release the 
 ## Interested Individuals
 
 1. Dan Steren
+2. Yoojeong Berry
