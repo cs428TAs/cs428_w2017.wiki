@@ -31,12 +31,12 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 5
 10  | [[Risk]]                                          | 4
-11  | [[Geocoded Outdoor Challenges]]                   | 4
+11  | [[Geocoded Outdoor Challenges]]                   | 5
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 1
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 6
-16  | [[Meal Planner]]                                  | 2
+16  | [[Meal Planner]]                                  | 3
 17  | [[Make Me Study App]]                             | 1
 18  | [[Small Business Management App]]                 | 4
 
