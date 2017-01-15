@@ -30,7 +30,7 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Cartoon Making Web App]]                        | 2
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 5
-10  | [[Risk]]                                          | 4
+10  | [[Risk]]                                          | 5
 11  | [[Geocoded Outdoor Challenges]]                   | 5
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
