@@ -6,4 +6,4 @@ I propose that we remake the risk game
 2. Hunter Rees
 3. Andrew Manwaring
 4. Kent Coble
-5. ...
+5. Jon Francis
