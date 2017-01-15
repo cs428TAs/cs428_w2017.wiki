@@ -14,4 +14,5 @@ Requirements for this project would include:
 
 1. Zachary Lohner
 2. Tanner Mitchell... love BoI + Spelunky. Polished RNG would b way fun to figure.
+3. Kent Coble
 
