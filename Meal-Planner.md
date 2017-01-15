@@ -5,3 +5,4 @@ There are plenty of extra features that could be added in after the basic functi
 
 #Interested
 * Matt Manhardt
+* Clayton Condie
