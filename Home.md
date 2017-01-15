@@ -36,7 +36,7 @@ After the deadline for proposals are in, students will put their names on lists 
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 1
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 3
-16  | [[Meal Planner]]                                  | 1
+16  | [[Meal Planner]]                                  | 2
 17  | [[Make Me Study App]]                             | 1
 18  | [[Small Business Management App]]                 | 4
 
