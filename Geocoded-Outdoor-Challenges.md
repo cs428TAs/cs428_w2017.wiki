@@ -8,3 +8,4 @@ Note: This would have to have some offline functionality (or queued content) to 
 2. Tanner Mitchell (did a similar, but very basic, app a year ago)
 3. Laura Hovey
 4. Yoojeong Berry
+5. Scott McKenzie
