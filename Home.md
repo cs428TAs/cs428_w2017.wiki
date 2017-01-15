@@ -30,15 +30,15 @@ After the deadline for proposals are in, students will put their names on lists 
 7   | [[Cartoon Making Web App]]                        | 2
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 5
-10  | [[Risk]]                                          | 3
+10  | [[Risk]]                                          | 4
 11  | [[Geocoded Outdoor Challenges]]                   | 4
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 1
-15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 2
+15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 3
 16  | [[Meal Planner]]                                  | 1
 17  | [[Make Me Study App]]                             | 1
-18  | [[Small Business Management App]]                 | 3
+18  | [[Small Business Management App]]                 | 4
 
 ### Notes
 
