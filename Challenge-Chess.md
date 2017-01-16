@@ -21,3 +21,4 @@ For this app we will need to develop a server with a database system to register
 9. Steven Brown
 10. Jon Francis
 11. Megan Arnell
+12. Dallas Bitter
