@@ -19,3 +19,4 @@ The idea is to make an iOS app, but with enough people in the group we could mak
 * Matt Manhardt
 * Scott McKenzie
 * Kent Coble
+* Nick Bonner
