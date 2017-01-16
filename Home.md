@@ -22,7 +22,7 @@ After the deadline for proposals are in, students will put their names on lists 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Joseph's Proposal Example]]                     | 1
-2   | [[Survive The Night   (Zombie Survival Game)]]    | 7 
+2   | [[Survive The Night   (Zombie Survival Game)]]    | 8 
 3   | [[Media Companion App]]                           | 1
 4   | [[Challenge Chess]]                               | 13
 5   | [[Patriarchal]]                                   | 3
@@ -35,7 +35,7 @@ After the deadline for proposals are in, students will put their names on lists 
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 1
-15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 9
+15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 10
 16  | [[Meal Planner]]                                  | 5
 17  | [[Make Me Study App]]                             | 1
 18  | [[Small Business Management App]]                 | 6
