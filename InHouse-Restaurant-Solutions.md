@@ -20,3 +20,4 @@ Have you ever been at a restaurant, finished eating, and had to wait 15 more min
 4. David Call
 5. Danny Harding
 6. Megan Arnell
+7. Chase Robertson
