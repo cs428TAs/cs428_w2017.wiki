@@ -21,3 +21,4 @@ Requirements for this project would include:
 7. Dallas Bitter
 8. Jake Anderson
 9. Gavin Nitta
+10. Elizabeth Wallace
