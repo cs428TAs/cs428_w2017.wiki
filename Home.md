@@ -25,11 +25,11 @@ After the deadline for proposals are in, students will put their names on lists 
 2   | [[Survive The Night   (Zombie Survival Game)]]    | 7 
 3   | [[Media Companion App]]                           | 1
 4   | [[Challenge Chess]]                               | 12
-5   | [[Patriarchal]]                                   | 1
+5   | [[Patriarchal]]                                   | 2
 6   | [[Recreate classic computer games]]               | 6
 7   | [[Cartoon Making Web App]]                        | 2
 8   | [[Munchkins(or something like it) webapp]]        | 1
-9   | [[InHouse Restaurant Solutions]]                  | 5
+9   | [[InHouse Restaurant Solutions]]                  | 6
 10  | [[Risk]]                                          | 5
 11  | [[Geocoded Outdoor Challenges]]                   | 5
 12  | [[Fruits and Veggies for the Inner City]]         | 1
@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 8
 16  | [[Meal Planner]]                                  | 3
 17  | [[Make Me Study App]]                             | 1
-18  | [[Small Business Management App]]                 | 4
+18  | [[Small Business Management App]]                 | 5
 
 ### Notes
 
