@@ -12,3 +12,4 @@ I'm proposing the project of taking an old, classic game, and rewriting it from 
 5. J.R. Walther
 6. John Larson
 7. Alex Morris
+8. Kyle Cornelison
