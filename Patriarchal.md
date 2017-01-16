@@ -33,3 +33,4 @@ I think this app will be a great project because (I believe) we can release the 
 
 1. Dan Steren
 2. Yoojeong Berry
+3. Kyle Cornelison
