@@ -7,7 +7,6 @@ I recently stumbled across a copy of [Treasure Mountain](https://en.wikipedia.or
 I'm proposing the project of taking an old, classic game, and rewriting it from scratch for today's platforms. Not Treasure Mountain in particular, just any classic game that we feel shouldn't be lost due to incompatibility issues. We wouldn't sell the game or make it widely available without making sure that's acceptable. As long as we're careful I think we can do it without any legal repercussions.  It would mostly be an exercise in imitation. If this still seems unethical we can take concepts from a variety of classic games and simply incorporate them into a new game.
 
 ## Interested Individuals
-1. Dan Steren
 2. Michael Farnsworth 
 3. Zachary Lohner
 5. J.R. Walther
