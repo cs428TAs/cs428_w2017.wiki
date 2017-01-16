@@ -26,7 +26,7 @@ After the deadline for proposals are in, students will put their names on lists 
 3   | [[Media Companion App]]                           | 1
 4   | [[Challenge Chess]]                               | 13
 5   | [[Patriarchal]]                                   | 3
-6   | [[Recreate classic computer games]]               | 5
+6   | [[Recreate classic computer games]]               | 6
 7   | [[Cartoon Making Web App]]                        | 2
 8   | [[Munchkins(or something like it) webapp]]        | 1
 9   | [[InHouse Restaurant Solutions]]                  | 7
