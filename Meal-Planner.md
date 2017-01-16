@@ -8,3 +8,4 @@ There are plenty of extra features that could be added in after the basic functi
 * Clayton Condie
 * Yoojeong Berry
 * Gavin Nitta
+* Kyle Cornelison
