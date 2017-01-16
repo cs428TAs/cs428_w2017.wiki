@@ -24,7 +24,7 @@ After the deadline for proposals are in, students will put their names on lists 
 1   | [[Joseph's Proposal Example]]                     | 1
 2   | [[Survive The Night   (Zombie Survival Game)]]    | 7 
 3   | [[Media Companion App]]                           | 1
-4   | [[Challenge Chess]]                               | 12
+4   | [[Challenge Chess]]                               | 13
 5   | [[Patriarchal]]                                   | 2
 6   | [[Recreate classic computer games]]               | 5
 7   | [[Cartoon Making Web App]]                        | 2
