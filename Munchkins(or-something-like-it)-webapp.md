@@ -16,3 +16,4 @@ If you like board games, especially ones that have a bit of fantasy involved, pr
 
 # Interested Persons #
 1. Andrew King
+2. Jesse Thomson
