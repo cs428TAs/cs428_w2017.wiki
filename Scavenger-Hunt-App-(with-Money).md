@@ -16,6 +16,7 @@ Each location can have custom text, picture, and video content. Additionally, pa
 * iOS (Swift 3.0)
 * Android (Java)
 * Server/Database (Open to ideas, but maybe a Node/Express server with a Mongo database?)
+* Ideally, we would create a website as well where people could log into a dashboard for scavenger hunt creation and to view stats associated with the various scavenger hunts they have both created and completed.
 
 ## Interested Individuals
 
