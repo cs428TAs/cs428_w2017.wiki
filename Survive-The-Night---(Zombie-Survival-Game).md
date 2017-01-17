@@ -46,11 +46,10 @@ The player would then continue to spend the daylight hours scavenging for materi
 ## Interested Individuals
 
 1. Clayton Condie
-2. Andrew Manwaring (If I may, one thing I would love to add to the gameplay would be a large variety of funny weapons and traps for killing zombies. See: https://www.youtube.com/watch?v=KuuJr6i9mcA)
-3. Mike Farnsworth 
-4. J.R. Walther
-5. Steven Brown
-6. Alex Morris
-7. Jake Anderson
-8. Elizabeth Wallace
+2. Andrew Manwaring (If I may, one thing I would love to add to the gameplay would be a large variety of funny weapons and traps for killing zombies. See: https://www.youtube.com/watch?v=KuuJr6i9mcA) 
+3. J.R. Walther
+4. Steven Brown
+5. Alex Morris
+6. Jake Anderson
+7. Elizabeth Wallace
 
