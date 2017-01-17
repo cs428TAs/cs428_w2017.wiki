@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Meal Planner]]                                  | 6
 17  | [[Make Me Study App]]                             | 1
 18  | [[Small Business Management App]]                 | 7
-19  | [[Scavenger Hunt App (with Money)]]               | 1
+19  | [[Scavenger Hunt App (with Money)]] *New!*        | 1
 
 ### Notes
 
