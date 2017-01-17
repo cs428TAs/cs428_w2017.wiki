@@ -38,7 +38,7 @@ After the deadline for proposals are in, students will put their names on lists 
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 10
 16  | [[Meal Planner]]                                  | 6
 17  | [[Make Me Study App]]                             | 1
-18  | [[Small Business Management App]]                 | 6
+18  | [[Small Business Management App]]                 | 7
 19  | [[Scavenger Hunt App (with Money)]]               | 1
 
 ### Notes
