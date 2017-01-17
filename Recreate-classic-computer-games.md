@@ -7,7 +7,7 @@ I recently stumbled across a copy of [Treasure Mountain](https://en.wikipedia.or
 I'm proposing the project of taking an old, classic game, and rewriting it from scratch for today's platforms. Not Treasure Mountain in particular, just any classic game that we feel shouldn't be lost due to incompatibility issues. We wouldn't sell the game or make it widely available without making sure that's acceptable. As long as we're careful I think we can do it without any legal repercussions.  It would mostly be an exercise in imitation. If this still seems unethical we can take concepts from a variety of classic games and simply incorporate them into a new game.
 
 ## Interested Individuals
-2. Michael Farnsworth 
+2. Michael Farnsworth (Some additional classic games that might be fun to make: Oregon trail, Sim City, Lode Runner, and Super Smash Brothers 64. We could also take elements from any of these and make our own original spin on it. For example, a competitive spin on Oregon Trail called 'California Gold Rush'. It could play like Oregon Trail except you can raid other wagon teams, make and break alliances, trade with other teams for supplies, and salvage supplies off of abandoned wagons. The goal of the game is to maximize your share of the Gold when you arrive in California, if you arrive in California.)
 3. Zachary Lohner
 5. J.R. Walther
 6. John Larson
