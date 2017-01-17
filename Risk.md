@@ -7,3 +7,4 @@ I propose that we remake the risk game
 3. Andrew Manwaring
 4. Kent Coble
 5. Jon Francis
+6. Brian Tiu
