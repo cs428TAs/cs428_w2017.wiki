@@ -26,4 +26,4 @@ I think another great feature would be to keep track of what users watch, and wh
 
 # Interested Individuals
 1. Trevor Anderson
-2. 
+2. Jesse Thomson
