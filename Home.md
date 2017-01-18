@@ -28,7 +28,7 @@ After the deadline for proposals are in, students will put their names on lists 
 5   | [[Patriarchal]]                                   | 3
 6   | [[Recreate classic computer games]]               | 6
 7   | [[Cartoon Making Web App]]                        | 2
-8   | [[Munchkins(or something like it) webapp]]        | 1
+8   | [[Munchkins(or something like it) webapp]]        | 2
 9   | [[InHouse Restaurant Solutions]]                  | 10
 10  | [[Risk]]                                          | 5
 11  | [[Geocoded Outdoor Challenges]]                   | 6
