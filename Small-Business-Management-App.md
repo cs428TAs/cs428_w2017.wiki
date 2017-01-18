@@ -21,4 +21,3 @@ The idea is to make an iOS app, but with enough people in the group we could mak
 * Kent Coble
 * Nick Bonner
 * Gavin Nitta
-* Hojune Yoo
