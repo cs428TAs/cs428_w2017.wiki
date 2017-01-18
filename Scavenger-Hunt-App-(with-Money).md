@@ -21,3 +21,4 @@ Each location can have custom text, picture, and video content. Additionally, pa
 ## Interested Individuals
 
 1. Jesse Thomson
+2. Hojune Yoo
