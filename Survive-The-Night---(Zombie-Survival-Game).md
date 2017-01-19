@@ -52,4 +52,5 @@ The player would then continue to spend the daylight hours scavenging for materi
 5. Alex Morris
 6. Jake Anderson
 7. Elizabeth Wallace
+8. Ryan Savage
 
