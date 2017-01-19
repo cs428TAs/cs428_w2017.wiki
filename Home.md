@@ -31,7 +31,7 @@ After the deadline for proposals are in, students will put their names on lists 
 8   | [[Munchkins(or something like it) webapp]]        | 2
 9   | [[InHouse Restaurant Solutions]]                  | 10
 10  | [[Risk]]                                          | 5
-11  | [[Geocoded Outdoor Challenges]]                   | 6
+11  | [[Geocoded Outdoor Challenges]]                   | 5
 12  | [[Fruits and Veggies for the Inner City]]         | 1
 13  | [[Government Simulation Game]]                    | 1
 14  | [[Jeunesse de Lyon]]                              | 2
@@ -39,7 +39,7 @@ After the deadline for proposals are in, students will put their names on lists 
 16  | [[Meal Planner]]                                  | 10
 17  | [[Make Me Study App]]                             | 1
 18  | [[Small Business Management App]]                 | 6
-19  | [[Scavenger Hunt App (with Money)]] *New!*        | 2
+19  | [[Scavenger Hunt App (with Money)]] *New!*        | 3
 
 ### Notes
 
