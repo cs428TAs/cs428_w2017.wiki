@@ -1,3 +1,5 @@
+![](https://s26.postimg.org/n889uefhl/Guy_Walking.gif)
+
 # Proposal
 
 I propose a project for a randomly generated dungeon crawler game (think something like Nethack or Binding of Isaac)
