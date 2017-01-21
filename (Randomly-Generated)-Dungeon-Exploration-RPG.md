@@ -1,4 +1,4 @@
-![](https://s26.postimg.org/n889uefhl/Guy_Walking.gif)
+![](https://s26.postimg.org/3rnk7vkdl/Guy_Walking_Slow.gif)
 
 # Proposal
 
