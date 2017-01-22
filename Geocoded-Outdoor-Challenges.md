@@ -9,4 +9,3 @@ Note: This would have to have some offline functionality (or queued content) to 
 3. Laura Hovey
 4. Yoojeong Berry
 5. Scott McKenzie
-6. ~~Dan Steren~~ I moved to the new [Scavenger Hunt App](https://github.com/cs428TAs/cs428_w2017/wiki/Scavenger-Hunt-App-%28with-Money%29) You should check it out...
