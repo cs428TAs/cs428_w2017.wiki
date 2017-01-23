@@ -21,25 +21,25 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Joseph's Proposal Example]]                     | 1
+1   | ~~[[Joseph's Proposal Example]]~~                     | 1
 2   | [[Survive The Night   (Zombie Survival Game)]]    | 8 
-3   | [[Media Companion App]]                           | 2
+3   | ~~[[Media Companion App]]~~                           | 2
 4   | [[Challenge Chess]]                               | 13
-5   | [[Patriarchal]]                                   | 3
+5   | ~~[[Patriarchal]]~~                                   | 3
 6   | [[Recreate classic computer games]]               | 6
-7   | [[Cartoon Making Web App]]                        | 2
-8   | [[Munchkins(or something like it) webapp]]        | 2
+7   | ~~[[Cartoon Making Web App]]~~                        | 2
+8   | ~~[[Munchkins(or something like it) webapp]]~~        | 2
 9   | [[InHouse Restaurant Solutions]]                  | 10
 10  | [[Risk]]                                          | 5
 11  | [[Geocoded Outdoor Challenges]]                   | 5
-12  | [[Fruits and Veggies for the Inner City]]         | 1
-13  | [[Government Simulation Game]]                    | 1
-14  | [[Jeunesse de Lyon]]                              | 2
+12  | ~~[[Fruits and Veggies for the Inner City]]~~         | 1
+13  | ~~[[Government Simulation Game]]~~                    | 1
+14  | ~~[[Jeunesse de Lyon]]~~                              | 2
 15  | [[(Randomly Generated) Dungeon Exploration RPG]]  | 10
 16  | [[Meal Planner]]                                  | 10
-17  | [[Make Me Study App]]                             | 1
+17  | ~~[[Make Me Study App]]~~                             | 1
 18  | [[Small Business Management App]]                 | 6
-19  | [[Scavenger Hunt App (with Money)]] *New!*        | 3
+19  | ~~[[Scavenger Hunt App (with Money)]]~~        | 3
 
 ### Notes
 
