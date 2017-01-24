@@ -1,5 +1,6 @@
 #DELIVERABLES
 [Deliverable 1: Our Wiki](https://github.com/scottymack/428-Restaurant/wiki)
+
 [Deliverable 2: Organization Chart] (https://github.com/scottymack/428-Restaurant/wiki/Deliverable-2:-Organization-Chart)
 
 #OVERVIEW
