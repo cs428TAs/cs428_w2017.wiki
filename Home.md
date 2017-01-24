@@ -25,7 +25,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 <sup>3</sup> Your list will look sparse/empty for a week or two, probably.
 
-<sup>4</sup> [This project from last year](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) might be a good example for you to look at. And you can look at the others from last year too. This link isn't the best project from last year, but a good one.
+<sup>4</sup> [This project from last year](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) might be a good example for you to look at. And you can look at the others from last year too. This project isn't the best project from last year, but a good one.
 
 ## Proposed Projects
 
