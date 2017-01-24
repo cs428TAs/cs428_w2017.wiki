@@ -1,1 +1,0 @@
-# Team Organization Chart
