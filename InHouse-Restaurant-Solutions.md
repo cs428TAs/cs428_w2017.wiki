@@ -9,7 +9,7 @@
 
 [Deliverable 5: Design Document](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-5:-Design-Document)
 
-[Deliverable 6: Test Plan and Specification](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-1:-Test-Plan-and-Specification)
+[Deliverable 6: Test Plan and Specification](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-6:-Test-Plan-and-Specification)
 
 [Deliverable 7: Code Review](https://github.com/scottymack/428-Restaurant/wiki/Deliverable-7:-Code-Review)
 
