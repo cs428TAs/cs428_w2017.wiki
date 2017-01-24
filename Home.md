@@ -11,7 +11,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 1. Create a new Github repository for your project.<sup>1</sup>
 2. Must create a list of deliverables<sup>2</sup> on your new repo's Wiki page.
 3. Must create a list of all team-members.
-4. Must add your project to the list below with a link to the Wiki page.
+4. Must add your project to the list below with a link to the Wiki page.<sup>3</sup>
 
 ### Projects
 
@@ -22,6 +22,8 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 <sup>1</sup> You may use any personal account or "throwaway" account that you have access to.
 
 <sup>2</sup> Deliverables means any final documents, projects, etc, that your team produces. They are the artifacts that we will criticize and they are graded. You should have a list on your Wiki page where you can put links to each of the future deliverables, including things like the organization chart and the requirements doc.
+
+<sup>3</sup> [This project from last year](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) might be a good example for you to look at. And you can look at the others from last year too. This link isn't the best project, but a good one.
 
 ## Proposed Projects
 
