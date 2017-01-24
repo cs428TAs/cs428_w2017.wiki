@@ -23,7 +23,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 <sup>2</sup> Deliverables means any final documents, projects, etc, that your team produces. They are the artifacts that we will criticize and they are graded. You should have a list on your Wiki page where you can put links to each of the future deliverables, including things like the organization chart and the requirements doc.
 
-<sup>3</sup> [This project from last year](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) might be a good example for you to look at. And you can look at the others from last year too. This link isn't the best project, but a good one.
+<sup>3</sup> [This project from last year](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) might be a good example for you to look at. And you can look at the others from last year too. This link isn't the best project from last year, but a good one.
 
 ## Proposed Projects
 
