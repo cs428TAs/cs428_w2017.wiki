@@ -17,6 +17,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 1. [[GeoCoding Outdoor Challenges Group]]
 2. [InHouse Restaurant Solutions] (https://github.com/scottymack/428-Restaurant/wiki)
+3. [Challenge Chess] (https://github.com/hunterrees/challengeChess/wiki)
 
 ### Notes
 
