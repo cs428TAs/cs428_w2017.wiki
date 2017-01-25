@@ -15,7 +15,7 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ### Projects
 
-1. [First project goes here](https://github.com/smartrockclimbing/Smart-Rock-Climbing/wiki) (first team to complete this gets to delete this example! 🥇 By the way, this link goes to a project from last year. (It wasn't the best but it was well-done.)) [[GeoCoding Outdoor Challenges Group]]
+1. [[GeoCoding Outdoor Challenges Group]]
 
 ### Notes
 
