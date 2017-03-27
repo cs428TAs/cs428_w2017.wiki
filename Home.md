@@ -15,11 +15,11 @@ This wiki hosts our Kickstarter. After the projects have either been "funded" or
 
 ### Projects
 
-1. [GeoCoded Outdoor Challenges] (https://github.com/dansteren/geo-challenge/wiki)
-2. [InHouse Restaurant Solutions] (https://github.com/scottymack/428-Restaurant/wiki)
-3. [Challenge Chess] (https://github.com/hunterrees/challengeChess/wiki)
-4. [Food Forecast] (https://github.com/farns24/cs_428_meal_planner/wiki)
-5. [Survive The Night] (https://github.com/ccondie/SurviveTheNight/wiki)
+1. [GeoCoded Outdoor Challenges](https://github.com/dansteren/geo-challenge/wiki)
+2. [InHouse Restaurant Solutions](https://github.com/scottymack/428-Restaurant/wiki)
+3. [Challenge Chess](https://github.com/hunterrees/challengeChess/wiki)
+4. [Food Forecast](https://github.com/farns24/cs_428_meal_planner/wiki)
+5. [Survive The Night](https://github.com/ccondie/SurviveTheNight/wiki)
 6. [Dungeon RPG](https://github.com/zlohner/DungeonRPG/wiki)
 
 ### Notes
